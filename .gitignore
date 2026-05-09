@@ -1,0 +1,35 @@
+.DS_Store
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# Public repo should stay focused on the final research presentation
+FER_Evaluate.ipynb
+FER_Experiment.ipynb
+FER_GPU.ipynb
+data.txt
+data_loader.py
+evaluator.py
+main.py
+models.py
+run_experiment.py
+trainer.py
+visualizer.py
+training_comparison.png
+
+# Local experiment artifacts and large model files
+results/
+*.keras
+*.h5
+*.npy
+training_history.json
+
+# Local datasets and archives
+data/
+fer2013.csv
+fer2013.zip
+archive/
+__MACOSX/
