@@ -74,6 +74,10 @@ The repository includes exported figures that summarize the main outcomes of the
 - `per_class_recall.png`
 - `efficiency_comparison.png`
 
+## Poster
+
+- `final_poster.pdf` - final presentation poster summarizing the research question, methodology, results, and conclusions
+
 ## Notes
 
 - Large artifacts such as saved model weights, dataset archives, and `.npy` files are intentionally excluded from version control.
